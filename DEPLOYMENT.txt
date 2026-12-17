@@ -1,0 +1,36 @@
+ALEEHA'S DISCRETE CITY — deployment-ready static website
+=======================================================
+
+Deploy with Cloudflare Pages (no GitHub required)
+1. Sign into https://dash.cloudflare.com/
+2. Open Workers & Pages, then use the option to create a Pages application
+   with direct upload / drag and drop.
+3. Choose a project name, upload this ZIP, then deploy.
+4. Open the assigned pages.dev URL on your laptop and phone.
+   Check that it is publicly accessible before submitting the URL to your teacher.
+Official guide: https://developers.cloudflare.com/pages/get-started/direct-upload/
+
+Alternative: Netlify Drop
+1. Extract this ZIP into a folder.
+2. Visit https://app.netlify.com/drop and sign in.
+3. Drop the extracted folder containing index.html at its top level.
+4. Open the assigned netlify.app URL. Ensure the project is public.
+Official guide: https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/
+
+No build command, npm install, GitHub repository or API key is required.
+Keep index.html and the assets folder together, with the same names and paths.
+The MP4 videos use H.264/AAC and fast start, with a 1920x1080 desktop version
+and 720x1280 portrait mobile version. Only the selected version is requested;
+a poster/background JPEG remains available if the video has not started.
+Videos begin muted where browser autoplay permits; use the sound control
+to enable audio. If autoplay is blocked, use Play. Low-power/data-saving modes
+and reduced-motion preferences can affect automatic playback.
+
+Learning modules, games, quizzes, local browser progress and the built-in
+course tutor are static client-side features. The optional connected tutor
+requires a separately hosted HTTPS endpoint; no such backend/key was supplied.
+Progress is stored in the current browser, not synchronized across devices.
+The original aerial footage credit is retained on the site.
+
+Before submitting: check the homepage, intro playback and unmute, City Atlas,
+Arcade, labs, quiz and City Guide on a desktop and a mobile browser.
